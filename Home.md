@@ -1,1 +1,1 @@
-Welcome to the watches wiki! Hurray Alhumdulillah! Breonna Taylor.
+Welcome to the watches wiki! Hurray Alhumdulillah! Breonna.
