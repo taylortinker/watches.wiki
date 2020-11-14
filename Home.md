@@ -1,1 +1,1 @@
-Welcome to the watches wiki! Hurray Alhumdulillah! This app is cool. 
+Welcome to the watches wiki! Hurray Alhumdulillah! Breonna Taylor.
